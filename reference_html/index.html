@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Royal Scents | Luxury Men's Perfumes</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header>
+    <nav class="navbar">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="img/logo.png" alt="Royal Scents Logo">
+        <h2>Royal<span>Scents</span></h2>
+      </div>
+
+      <!-- Menu -->
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Perfumes</a></li>
+        <li><a href="#footer">Contact</a></li>
+      </ul>
+
+      <!-- Icons -->
+      <div class="icons">
+        <i class="fa-regular fa-user" title="Account"></i>
+        <i class="fa-solid fa-cart-shopping" title="Cart"></i>
+        <i class="fa-solid fa-magnifying-glass" title="Search"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <h1>Royal Scents</h1>
+      <p>Iconic Men's Fragrances • Dior, Valentino, Jean Paul Gaultier &amp; More</p>
+      <a href="#products" class="shop-btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section id="services" class="services">
+    <div class="section-title">
+      <span>WHY CHOOSE US</span>
+      <h1>Crafted For Gentlemen</h1>
+      <p>
+        100% original luxury men's perfumes with long-lasting projection and signature masculine elegance.
+      </p>
+    </div>
+
+    <div class="services-container">
+      <!-- Card 1 -->
+      <div class="service-card">
+        <div class="icon-box">
+          <i class="fa-solid fa-truck-fast"></i>
+        </div>
+        <h2>Express Delivery</h2>
+        <p>
+          Fast and secure doorstep delivery with temperature-protected packaging.
+        </p>
+        <a href="#products">Read More</a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="service-card special">
+        <div class="icon-box">
+          <i class="fa-solid fa-gem"></i>
+        </div>
+        <h2>100% Authentic</h2>
+        <p>
+          Guaranteed original sealed bottles sourced directly from official luxury houses.
+        </p>
+        <a href="#products">Read More</a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="service-card">
+        <div class="icon-box">
+          <i class="fa-solid fa-percent"></i>
+        </div>
+        <h2>Exclusive Bundles</h2>
+        <p>
+          Enjoy VIP discounts and complimentary travel atomizers on every order.
+        </p>
+        <a href="#products">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="about">
+    <div class="about-video">
+      <div class="video-box">
+        <img src="img/about-banner.jpg" alt="Luxury Perfumes Showcase">
+      </div>
+    </div>
+
+    <div class="about-text">
+      <span class="about-subtitle">LUXURY FRAGRANCE HOUSE</span>
+      <h2>
+        Defining Presence <br>
+        With Every Spray
+      </h2>
+      <p>
+        At Royal Scents, we curate the world's most iconic men's fragrances—from bold spicy elixirs like Dior Sauvage and Jean Paul Gaultier Le Male to refined woods and fresh aquatic classics.
+      </p>
+      <p>
+        Whether you seek an unforgettable evening scent or a crisp signature fragrance for daily wear, our collection brings prestige and confidence.
+      </p>
+
+      <div class="about-buttons">
+        <a href="#products" class="about-btn">Explore Collection</a>
+        <a href="#services" class="about-btn2">
+          <i class="fa-solid fa-spray-can-sparkles"></i>
+          Our Guarantee
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRODUCTS (24 PERFUMES) ================= -->
+  <section class="products" id="products">
+    <h2 class="section-title">Men's Perfume Collection</h2>
+
+    <div class="product-tabs">
+      <button class="tab-btn active" onclick="showCategory('designer', this)">Designer Icons (8)</button>
+      <button class="tab-btn" onclick="showCategory('niche', this)">Niche &amp; Oud (8)</button>
+      <button class="tab-btn" onclick="showCategory('fresh', this)">Fresh &amp; Sport (8)</button>
+    </div>
+
+    <!-- TAB 1: DESIGNER ICONS -->
+    <div class="product-content active" id="designer">
+      <div class="perfume-container">
+
+        <div class="perfume-card">
+          <img src="img/sauvage.jpg" alt="Dior Sauvage Elixir">
+          <div class="perfume-overlay">
+            <h3>Dior Sauvage Elixir</h3>
+            <p>Spicy Cinnamon • Lavender • Rich Woods</p>
+            <span>$180</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/valentino.jpg" alt="Valentino Uomo Born In Roma">
+          <div class="perfume-overlay">
+            <h3>Valentino Born In Roma</h3>
+            <p>Smoky Vetiver • Ginger • Mineral Salt</p>
+            <span>$135</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/jpg_elixir.jpg" alt="Jean Paul Gaultier Le Male Elixir">
+          <div class="perfume-overlay">
+            <h3>JPG Le Male Elixir</h3>
+            <p>Warm Vanilla • Honey • Tobacco Leaf</p>
+            <span>$145</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/jpg_ultra.jpg" alt="Jean Paul Gaultier Ultra Male">
+          <div class="perfume-overlay">
+            <h3>JPG Ultra Male</h3>
+            <p>Juicy Pear • Cinnamon • Black Vanilla</p>
+            <span>$125</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/bleu_chanel.jpg" alt="Bleu de Chanel Parfum">
+          <div class="perfume-overlay">
+            <h3>Bleu de Chanel Parfum</h3>
+            <p>Aromatic Citrus • Cedar • Sandalwood</p>
+            <span>$175</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/swy_intensely.jpg" alt="Stronger With You Intensely">
+          <div class="perfume-overlay">
+            <h3>Stronger With You Intensely</h3>
+            <p>Spiced Toffee • Cinnamon • Suede</p>
+            <span>$130</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/ysl_y.jpg" alt="YSL Y Eau de Parfum">
+          <div class="perfume-overlay">
+            <h3>YSL Y Eau de Parfum</h3>
+            <p>Crisp Apple • Sage • Tonka Bean</p>
+            <span>$140</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/one_million.jpg" alt="Paco Rabanne 1 Million Elixir">
+          <div class="perfume-overlay">
+            <h3>1 Million Elixir</h3>
+            <p>Damask Rose • Vanilla • Davana</p>
+            <span>$135</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TAB 2: NICHE & OUD -->
+    <div class="product-content" id="niche">
+      <div class="perfume-container">
+
+        <div class="perfume-card">
+          <img src="img/creed_aventus.jpg" alt="Creed Aventus">
+          <div class="perfume-overlay">
+            <h3>Creed Aventus</h3>
+            <p>Pineapple • Smoky Birch • Oakmoss</p>
+            <span>$365</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/pdm_layton.jpg" alt="Parfums de Marly Layton">
+          <div class="perfume-overlay">
+            <h3>Parfums de Marly Layton</h3>
+            <p>Spiced Apple • Vanilla • Cardamom</p>
+            <span>$320</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/pdm_althair.jpg" alt="Parfums de Marly Althaïr">
+          <div class="perfume-overlay">
+            <h3>Parfums de Marly Althaïr</h3>
+            <p>Bourbon Vanilla • Cinnamon • Praline</p>
+            <span>$340</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/baccarat.jpg" alt="MFK Baccarat Rouge 540">
+          <div class="perfume-overlay">
+            <h3>Baccarat Rouge 540</h3>
+            <p>Saffron • Amberwood • Fir Resin</p>
+            <span>$350</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/tomford_oud.jpg" alt="Tom Ford Oud Wood">
+          <div class="perfume-overlay">
+            <h3>Tom Ford Oud Wood</h3>
+            <p>Rare Oud • Cardamom • Sandalwood</p>
+            <span>$295</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/tomford_tobacco.jpg" alt="Tom Ford Tobacco Vanille">
+          <div class="perfume-overlay">
+            <h3>Tom Ford Tobacco Vanille</h3>
+            <p>Tobacco Leaf • Creamy Vanilla • Cacao</p>
+            <span>$310</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/xerjoff_naxos.jpg" alt="Xerjoff XJ 1861 Naxos">
+          <div class="perfume-overlay">
+            <h3>Xerjoff XJ 1861 Naxos</h3>
+            <p>Golden Honey • Tobacco • Lavender</p>
+            <span>$285</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/initio_side.jpg" alt="Initio Side Effect">
+          <div class="perfume-overlay">
+            <h3>Initio Side Effect</h3>
+            <p>Warm Rum • Vanilla • Cinnamon Bark</p>
+            <span>$330</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TAB 3: FRESH & SPORT -->
+    <div class="product-content" id="fresh">
+      <div class="perfume-container">
+
+        <div class="perfume-card">
+          <img src="img/acqua_gio.jpg" alt="Acqua di Giò Profondo">
+          <div class="perfume-overlay">
+            <h3>Acqua di Giò Profondo</h3>
+            <p>Deep Marine Notes • Green Mandarin</p>
+            <span>$130</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/versace_eros.jpg" alt="Versace Eros Flame">
+          <div class="perfume-overlay">
+            <h3>Versace Eros Flame</h3>
+            <p>Blood Orange • Black Pepper • Vanilla</p>
+            <span>$115</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/versace_dylan.jpg" alt="Versace Dylan Blue">
+          <div class="perfume-overlay">
+            <h3>Versace Dylan Blue</h3>
+            <p>Calabrian Bergamot • Ambroxan • Incense</p>
+            <span>$105</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/allure_sport.jpg" alt="Chanel Allure Homme Sport">
+          <div class="perfume-overlay">
+            <h3>Allure Homme Sport</h3>
+            <p>Crisp Orange • Sea Breeze • White Musk</p>
+            <span>$145</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/invictus.jpg" alt="Paco Rabanne Invictus Victory">
+          <div class="perfume-overlay">
+            <h3>Invictus Victory Elixir</h3>
+            <p>Fresh Lemon • Incense • Tonka Bean</p>
+            <span>$125</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/dior_homme.jpg" alt="Dior Homme Sport">
+          <div class="perfume-overlay">
+            <h3>Dior Homme Sport</h3>
+            <p>Zesty Lemon • Bergamot • Pink Pepper</p>
+            <span>$135</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/polo_blue.jpg" alt="Ralph Lauren Polo Blue Parfum">
+          <div class="perfume-overlay">
+            <h3>Polo Blue Parfum</h3>
+            <p>Mandarin • Upcycled Oakwood • Vetiver</p>
+            <span>$115</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+        <div class="perfume-card">
+          <img src="img/montblanc.jpg" alt="Montblanc Explorer">
+          <div class="perfume-overlay">
+            <h3>Montblanc Explorer</h3>
+            <p>Italian Bergamot • Vetiver • Patchouli</p>
+            <span>$95</span>
+            <button>Order Now</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="footer" class="footer">
+    <p>© 2026 Royal Scents Luxury Perfumes. All Rights Reserved.</p>
+  </footer>
+
+  <!-- ================= TAB SWITCH SCRIPT ================= -->
+  <script>
+    function showCategory(id, btn) {
+      document.querySelectorAll('.product-content').forEach(el => {
+        el.classList.remove('active');
+      });
+      document.getElementById(id).classList.add('active');
+
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('active');
+      });
+      btn.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
